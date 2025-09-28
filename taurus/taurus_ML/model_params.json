@@ -1,0 +1,62 @@
+{
+  "feature_names": [
+    "sip_octet_3",
+    "sip_octet_4",
+    "dip_octet_3",
+    "dip_octet_4",
+    "sport_delta",
+    "dport_delta",
+    "avg_len_delta",
+    "pkt_len_delta",
+    "mid_delta"
+  ],
+  "weights": [
+    [
+      0,
+      -97,
+      0,
+      -96,
+      -362,
+      -369,
+      -728,
+      -25,
+      1003
+    ],
+    [
+      0,
+      194,
+      0,
+      194,
+      -83,
+      -69,
+      1462,
+      44,
+      -2047
+    ],
+    [
+      0,
+      -97,
+      0,
+      -97,
+      444,
+      437,
+      -735,
+      -19,
+      1044
+    ]
+  ],
+  "bias": [
+    -48,
+    97,
+    -49
+  ],
+  "label_map": {
+    "M": 0,
+    "N": 1,
+    "T": 2
+  },
+  "data_width": 16,
+  "weight_width": 16,
+  "acc_width": 32,
+  "scale": 34625
+}

@@ -1,0 +1,19 @@
+graph G {
+    "h0" [label="h0"] ;
+    "h1" [label="h1"] ;
+    "h2" [label="h2"] ;
+    "h3" [label="h3"] ;
+    "s0" [label="s0"] ;
+    "h0" -- "s0" [label="h0-eth0: 72:35:57:95:e7:ec
+<->
+s0-eth0: 3e:98:36:4d:4a:03"] ;
+    "h1" -- "s0" [label="h1-eth0: c2:05:2f:38:3f:a6
+<->
+s0-eth1: 8e:0b:ca:a6:ed:af"] ;
+    "h2" -- "s0" [label="h2-eth0: 52:10:2c:6d:e1:a6
+<->
+s0-eth2: 8a:d1:b9:90:3a:e3"] ;
+    "h3" -- "s0" [label="h3-eth0: ea:17:d9:24:62:be
+<->
+s0-eth3: 9a:b6:e7:23:10:ad"] ;
+}
